@@ -1,0 +1,37 @@
+chequeo,sector,brecha_final_pct,rank,n,min,max
+placebo tiempo 2009,no_petroleo,-6.6311583537022045,4.0,14.0,,
+placebo tiempo 2009,construccion,-26.533806735747067,3.0,14.0,,
+placebo tiempo 2009,comercio,-7.401804034548832,5.0,14.0,,
+placebo tiempo 2009,hoteles_rest,-17.358439713374295,1.0,14.0,,
+placebo tiempo 2009,industria,-13.374926046910696,7.0,14.0,,
+placebo tiempo 2009,ind_resto,-16.248673160618353,6.0,14.0,,
+inicio 2012,no_petroleo,49.687671571359736,1.0,14.0,,
+inicio 2012,construccion,279.5496117773036,4.0,14.0,,
+inicio 2012,comercio,33.912217367587786,1.0,14.0,,
+inicio 2012,hoteles_rest,83.10185793661135,3.0,14.0,,
+inicio 2012,industria,106.49638734270157,4.0,14.0,,
+inicio 2012,ind_resto,39.421870472198115,6.0,14.0,,
+inicio 2015,no_petroleo,53.099188291401966,1.0,14.0,,
+inicio 2015,construccion,301.19648938723753,2.0,14.0,,
+inicio 2015,comercio,31.662061242714934,2.0,14.0,,
+inicio 2015,hoteles_rest,81.57026409216658,4.0,14.0,,
+inicio 2015,industria,94.59522617867653,4.0,14.0,,
+inicio 2015,ind_resto,39.365145203390604,5.0,14.0,,
+pre desde 1997,no_petroleo,48.39530633743057,3.0,14.0,,
+pre desde 1997,construccion,254.25802284069295,1.0,14.0,,
+pre desde 1997,comercio,32.33480598153462,2.0,14.0,,
+pre desde 1997,hoteles_rest,63.20599450061071,2.0,14.0,,
+pre desde 1997,industria,79.61154607556054,3.0,14.0,,
+pre desde 1997,ind_resto,33.25955131677032,8.0,14.0,,
+leave-one-out (mín–máx),no_petroleo,53.363981866043034,,,46.744231374537804,47.298865043460815
+leave-one-out (mín–máx),construccion,289.87917129133956,,,158.92249845187104,366.61309814337324
+leave-one-out (mín–máx),comercio,32.82694729056086,,,27.720987185627386,33.848252716827496
+leave-one-out (mín–máx),hoteles_rest,82.82800346082675,,,60.4299861758339,86.84394636095536
+leave-one-out (mín–máx),industria,106.46932518752736,,,66.93880313661427,97.38429797700891
+leave-one-out (mín–máx),ind_resto,39.42223772838345,,,-0.5824272834317856,38.98117096235212
+sin CABA ni Bs. As.,no_petroleo,46.738838416987626,1.0,12.0,,
+sin CABA ni Bs. As.,construccion,289.88006547460105,2.0,12.0,,
+sin CABA ni Bs. As.,comercio,31.119275438005054,1.0,12.0,,
+sin CABA ni Bs. As.,hoteles_rest,60.43706482864055,3.0,12.0,,
+sin CABA ni Bs. As.,industria,66.92097754128325,5.0,12.0,,
+sin CABA ni Bs. As.,ind_resto,-0.5824272834317856,8.0,12.0,,

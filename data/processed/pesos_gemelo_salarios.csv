@@ -1,0 +1,85 @@
+sector,provincia,peso
+total,CABA,3.4645716206050323e-18
+total,Chaco,0.02884207700905785
+total,Corrientes,0.0
+total,Córdoba,0.0
+total,Entre Ríos,1.1297232554954998e-16
+total,Formosa,0.9711579229909424
+total,La Rioja,7.25762936906282e-20
+total,Misiones,1.1552108797731752e-17
+total,San Luis,0.0
+total,Santa Fe,0.0
+total,Santiago del Estero,4.6712441091992236e-17
+total,Tucumán,0.0
+industria,CABA,0.0
+industria,Chaco,5.9535457692022815e-18
+industria,Corrientes,0.7218245160234563
+industria,Córdoba,0.0
+industria,Entre Ríos,1.7058219892483824e-17
+industria,Formosa,0.18328253852800158
+industria,La Rioja,0.0
+industria,Misiones,3.3194029091438723e-18
+industria,San Luis,0.09489294544854232
+industria,Santa Fe,3.3733062153863204e-18
+industria,Santiago del Estero,8.121159713681783e-19
+industria,Tucumán,0.0
+construccion,CABA,2.755633073773799e-17
+construccion,Chaco,0.4858915823119755
+construccion,Corrientes,0.0
+construccion,Córdoba,0.0
+construccion,Entre Ríos,4.615390027408082e-17
+construccion,Formosa,1.1417464415123696e-17
+construccion,La Rioja,5.069494264043133e-17
+construccion,Misiones,1.888826944162442e-17
+construccion,San Luis,2.0336367452893518e-17
+construccion,Santa Fe,3.1590959848582345e-17
+construccion,Santiago del Estero,0.5141084176880245
+construccion,Tucumán,2.2634386965003085e-17
+comercio,CABA,0.0
+comercio,Chaco,0.0
+comercio,Corrientes,2.0773955949342967e-18
+comercio,Córdoba,2.461405760996192e-17
+comercio,Entre Ríos,0.28649700014746715
+comercio,Formosa,0.6259558978461067
+comercio,La Rioja,0.08754710200642614
+comercio,Misiones,0.0
+comercio,San Luis,1.943337681289786e-17
+comercio,Santa Fe,0.0
+comercio,Santiago del Estero,0.0
+comercio,Tucumán,1.4358992265000916e-17
+hoteles_rest,CABA,0.18509160190702145
+hoteles_rest,Chaco,0.0
+hoteles_rest,Corrientes,0.0
+hoteles_rest,Córdoba,2.2708991356840014e-17
+hoteles_rest,Entre Ríos,0.0
+hoteles_rest,Formosa,0.316997349795269
+hoteles_rest,La Rioja,5.553665504575212e-18
+hoteles_rest,Misiones,3.9397503286857177e-17
+hoteles_rest,San Luis,8.946735590553775e-18
+hoteles_rest,Santa Fe,0.4979110482977097
+hoteles_rest,Santiago del Estero,4.0786826667032295e-18
+hoteles_rest,Tucumán,2.9134217089377934e-17
+transporte,CABA,0.0
+transporte,Chaco,6.982017420599869e-17
+transporte,Corrientes,0.2210452723920864
+transporte,Córdoba,0.0
+transporte,Entre Ríos,0.0
+transporte,Formosa,0.0
+transporte,La Rioja,0.0
+transporte,Misiones,0.0
+transporte,San Luis,0.7789547276079138
+transporte,Santa Fe,8.47672916932427e-18
+transporte,Santiago del Estero,0.0
+transporte,Tucumán,1.3261187452751556e-17
+serv_empresariales,CABA,3.157982411888459e-17
+serv_empresariales,Chaco,0.0
+serv_empresariales,Corrientes,7.333670004128738e-17
+serv_empresariales,Córdoba,0.0
+serv_empresariales,Entre Ríos,0.0
+serv_empresariales,Formosa,0.0
+serv_empresariales,La Rioja,5.937433113265219e-16
+serv_empresariales,Misiones,0.0
+serv_empresariales,San Luis,1.0
+serv_empresariales,Santa Fe,0.0
+serv_empresariales,Santiago del Estero,3.931864445322441e-17
+serv_empresariales,Tucumán,1.6065588792835002e-16

@@ -1,0 +1,130 @@
+sector,provincia,peso
+total,Buenos Aires,3.394832620655355e-17
+total,CABA,0.6454413100911796
+total,Chaco,0.0
+total,Corrientes,0.0
+total,Córdoba,5.5976248941691e-17
+total,Entre Ríos,0.0
+total,Formosa,5.1542721064329825e-18
+total,La Rioja,1.35746423782312e-16
+total,Misiones,0.35455868990882045
+total,San Luis,0.0
+total,Santa Fe,0.0
+total,Santiago del Estero,3.2159392621952466e-17
+total,Tucumán,1.349831704744453e-16
+no_petroleo,Buenos Aires,0.0
+no_petroleo,CABA,0.7529943791031197
+no_petroleo,Chaco,0.0
+no_petroleo,Corrientes,8.7037233559826e-17
+no_petroleo,Córdoba,0.0
+no_petroleo,Entre Ríos,9.878607707092267e-18
+no_petroleo,Formosa,2.395952238307539e-17
+no_petroleo,La Rioja,1.1370738120690351e-17
+no_petroleo,Misiones,0.21312445807097644
+no_petroleo,San Luis,3.6517585190016954e-17
+no_petroleo,Santa Fe,0.03388116282590389
+no_petroleo,Santiago del Estero,0.0
+no_petroleo,Tucumán,1.1725685404081579e-17
+industria,Buenos Aires,0.0
+industria,CABA,0.6572818307027428
+industria,Chaco,1.7123286522326227e-18
+industria,Corrientes,9.418075199762155e-18
+industria,Córdoba,8.014880033641883e-18
+industria,Entre Ríos,0.0
+industria,Formosa,0.0
+industria,La Rioja,0.2534783995700186
+industria,Misiones,8.423037721887771e-20
+industria,San Luis,4.5146685937255166e-17
+industria,Santa Fe,0.0
+industria,Santiago del Estero,0.08923976972723889
+industria,Tucumán,0.0
+ind_proveedora,Buenos Aires,0.0
+ind_proveedora,CABA,8.392749315092933e-19
+ind_proveedora,Chaco,1.0438108236989321e-17
+ind_proveedora,Corrientes,0.0
+ind_proveedora,Córdoba,6.971866728790075e-17
+ind_proveedora,Entre Ríos,1.0972528701107278e-16
+ind_proveedora,La Rioja,0.4108319881151394
+ind_proveedora,Misiones,8.322751426438965e-17
+ind_proveedora,San Luis,1.4107168032767922e-17
+ind_proveedora,Santa Fe,0.1978814452699338
+ind_proveedora,Santiago del Estero,0.3912865666149268
+ind_proveedora,Tucumán,0.0
+ind_resto,Buenos Aires,9.757185873323887e-18
+ind_resto,CABA,0.9377267422058562
+ind_resto,Chaco,0.0
+ind_resto,Corrientes,5.551115123125783e-17
+ind_resto,Córdoba,1.7090665005603934e-18
+ind_resto,Entre Ríos,2.084620615353074e-17
+ind_resto,Formosa,8.236835149172179e-18
+ind_resto,La Rioja,0.06227325779414389
+ind_resto,Misiones,0.0
+ind_resto,San Luis,1.9587641608401102e-17
+ind_resto,Santa Fe,6.450162999214775e-18
+ind_resto,Santiago del Estero,0.0
+ind_resto,Tucumán,7.05801367601197e-18
+construccion,Buenos Aires,0.0
+construccion,CABA,0.0
+construccion,Chaco,9.403924455262843e-17
+construccion,Corrientes,0.07472043443759006
+construccion,Córdoba,0.0
+construccion,Entre Ríos,0.0
+construccion,Formosa,2.91371553612413e-17
+construccion,La Rioja,0.5019485663921496
+construccion,Misiones,1.542303691435454e-16
+construccion,San Luis,9.628912095719646e-17
+construccion,Santa Fe,0.39477882008022314
+construccion,Santiago del Estero,1.680624171722081e-16
+construccion,Tucumán,0.02855217909003754
+comercio,Buenos Aires,1.5395670849294163e-17
+comercio,CABA,0.2762155799548662
+comercio,Chaco,0.0
+comercio,Corrientes,0.16422934789844332
+comercio,Córdoba,0.155033446340246
+comercio,Entre Ríos,1.3239418419323453e-17
+comercio,Formosa,4.468031153492296e-19
+comercio,La Rioja,6.843595933013706e-18
+comercio,Misiones,2.8320478948173395e-18
+comercio,San Luis,0.14952683071656486
+comercio,Santa Fe,1.45214688467401e-17
+comercio,Santiago del Estero,0.0
+comercio,Tucumán,0.2549947950898796
+hoteles_rest,Buenos Aires,0.0
+hoteles_rest,CABA,0.40735871949403707
+hoteles_rest,Chaco,0.0
+hoteles_rest,Corrientes,0.11776516007631965
+hoteles_rest,Córdoba,4.824555693498728e-18
+hoteles_rest,Entre Ríos,2.5538693512013086e-17
+hoteles_rest,Formosa,1.8952165314163646e-17
+hoteles_rest,La Rioja,3.80043995367872e-18
+hoteles_rest,Misiones,2.209047529033039e-17
+hoteles_rest,San Luis,0.0
+hoteles_rest,Santa Fe,0.0
+hoteles_rest,Santiago del Estero,0.0
+hoteles_rest,Tucumán,0.4748761204296433
+transporte,Buenos Aires,0.6613688431613507
+transporte,CABA,3.275632481979917e-17
+transporte,Chaco,0.3386311568386497
+transporte,Corrientes,3.4849195953406824e-18
+transporte,Córdoba,0.0
+transporte,Entre Ríos,0.0
+transporte,Formosa,2.4551604685749487e-17
+transporte,La Rioja,0.0
+transporte,Misiones,0.0
+transporte,San Luis,0.0
+transporte,Santa Fe,3.082084709856088e-17
+transporte,Santiago del Estero,0.0
+transporte,Tucumán,3.746624541963042e-18
+serv_empresariales,Buenos Aires,0.1807576381414211
+serv_empresariales,CABA,1.0690235610555542e-17
+serv_empresariales,Chaco,1.6676548129803423e-17
+serv_empresariales,Corrientes,1.514610812918155e-16
+serv_empresariales,Córdoba,0.0
+serv_empresariales,Entre Ríos,0.10594353257161442
+serv_empresariales,Formosa,0.27619736047868076
+serv_empresariales,La Rioja,5.179565381531139e-17
+serv_empresariales,Misiones,0.42899692813345175
+serv_empresariales,San Luis,0.008104540674831951
+serv_empresariales,Santa Fe,0.0
+serv_empresariales,Santiago del Estero,0.0
+serv_empresariales,Tucumán,1.4541510389681824e-18
